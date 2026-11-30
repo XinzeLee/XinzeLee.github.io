@@ -3,6 +3,10 @@
     "lat": -36.38,
     "lon": -60.39
   },
+  "Australia / New South Wales": {
+    "lat": -32.16,
+    "lon": 147.03
+  },
   "Australia / Queensland": {
     "lat": -22.16,
     "lon": 144.58
@@ -47,17 +51,53 @@
     "lat": -18.53,
     "lon": -44.16
   },
+  "Brazil / Rio Grande do Sul": {
+    "lat": -29.84,
+    "lon": -53.77
+  },
   "Brazil / São Paulo": {
     "lat": -22.07,
     "lon": -48.43
+  },
+  "Canada / Alberta": {
+    "lat": 55,
+    "lon": -115
   },
   "Canada / British Columbia": {
     "lat": 55,
     "lon": -125
   },
+  "Canada / Ontario": {
+    "lat": 50,
+    "lon": -86
+  },
+  "Colombia / Bolívar": {
+    "lat": 9.37,
+    "lon": -74.8
+  },
+  "Denmark / North Denmark": {
+    "lat": 56.82,
+    "lon": 9.73
+  },
+  "Egypt / Cairo": {
+    "lat": 30.03,
+    "lon": 31.56
+  },
+  "Ethiopia / Tigray": {
+    "lat": 13.88,
+    "lon": 39.13
+  },
+  "France / Pays de la Loire": {
+    "lat": 47.66,
+    "lon": -0.82
+  },
   "Germany / Baden-Wurttemberg": {
     "lat": 48.54,
     "lon": 9.04
+  },
+  "Germany / Bavaria": {
+    "lat": 48.95,
+    "lon": 11.4
   },
   "Germany / Hesse": {
     "lat": 50.61,
@@ -67,9 +107,17 @@
     "lat": 51.48,
     "lon": 7.55
   },
+  "Ghana / Ashanti": {
+    "lat": 6.8,
+    "lon": -1.52
+  },
   "Ghana / Greater Accra": {
     "lat": 5.81,
     "lon": 0.1
+  },
+  "India / Andhra Pradesh": {
+    "lat": 15.92,
+    "lon": 80.19
   },
   "India / Delhi": {
     "lat": 28.63,
@@ -79,9 +127,21 @@
     "lat": 22.39,
     "lon": 71.75
   },
+  "India / Karnataka": {
+    "lat": 14.96,
+    "lon": 75.79
+  },
   "India / Puducherry": {
     "lat": 10.92,
     "lon": 79.81
+  },
+  "India / Tamil Nadu": {
+    "lat": 11.33,
+    "lon": 78.61
+  },
+  "India / Uttar Pradesh": {
+    "lat": 27.13,
+    "lon": 80.86
   },
   "Italy / Emilia-Romagna": {
     "lat": 44.53,
@@ -94,6 +154,14 @@
   "Italy / Lombardy": {
     "lat": 45.57,
     "lon": 9.77
+  },
+  "Italy / Tuscany": {
+    "lat": 43.46,
+    "lon": 11.14
+  },
+  "Italy / Veneto": {
+    "lat": 45.65,
+    "lon": 11.87
   },
   "Japan / Hyōgo": {
     "lat": 34.91,
@@ -135,6 +203,10 @@
     "lat": 52.45,
     "lon": 5.42
   },
+  "Pakistan / Azad Kashmir": {
+    "lat": 33.84,
+    "lon": 73.8
+  },
   "Pakistan / Islamabad": {
     "lat": 33.64,
     "lon": 73.2
@@ -155,6 +227,10 @@
     "lat": 46.77,
     "lon": 23.6
   },
+  "Saudi Arabia / Mecca Region": {
+    "lat": 21.67,
+    "lon": 41.5
+  },
   "Singapore": {
     "lat": 1.36,
     "lon": 103.82
@@ -170,6 +246,10 @@
   "South Korea / Incheon": {
     "lat": 37.46,
     "lon": 126.71
+  },
+  "South Korea / Jeollabuk-do": {
+    "lat": 35.82,
+    "lon": 127.11
   },
   "South Korea / Seoul": {
     "lat": 37.57,
@@ -190,6 +270,14 @@
   "Taiwan / Taipei": {
     "lat": 25.04,
     "lon": 121.56
+  },
+  "Türkiye / Istanbul": {
+    "lat": 41.07,
+    "lon": 29.05
+  },
+  "Uganda / Central Region": {
+    "lat": 0.28,
+    "lon": 32.63
   },
   "United Kingdom / England": {
     "lat": 52.53,
@@ -306,6 +394,10 @@
   "United States / Wisconsin": {
     "lat": 44.43,
     "lon": -89.69
+  },
+  "Vietnam / Ho Chi Minh City (HCMC)": {
+    "lat": 10.77,
+    "lon": 106.72
   },
   "Vietnam / Thừa Thiên Huế Province": {
     "lat": 15.93,

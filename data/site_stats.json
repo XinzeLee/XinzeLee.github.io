@@ -1,78 +1,94 @@
 {
   "since": "2026-10-07",
-  "total_hits": 1056,
-  "unique_visitors": 425,
-  "updated_at": "2026-11-23T22:59:24.105Z",
+  "total_hits": 1308,
+  "unique_visitors": 547,
+  "updated_at": "2026-11-30T23:21:09.562Z",
   "locations": [
     {
       "country": "United States",
       "province": "Florida",
       "lat": 27.76,
       "lon": -81.46,
-      "visitors": 80,
-      "hits": 393
+      "visitors": 88,
+      "hits": 426
     },
     {
       "country": "United States",
       "province": "California",
       "lat": 36.7,
       "lon": -118.76,
-      "visitors": 39,
-      "hits": 69
+      "visitors": 45,
+      "hits": 83
     },
     {
       "country": "Singapore",
       "province": "",
       "lat": 1.36,
       "lon": 103.82,
-      "visitors": 34,
-      "hits": 76
+      "visitors": 44,
+      "hits": 90
     },
     {
       "country": "United States",
       "province": "Iowa",
       "lat": 41.92,
       "lon": -93.31,
-      "visitors": 27,
-      "hits": 43
+      "visitors": 33,
+      "hits": 52
     },
     {
       "country": "Hong Kong",
       "province": "",
-      "visitors": 21,
-      "hits": 33
+      "visitors": 26,
+      "hits": 45
     },
     {
       "country": "United States",
       "province": "Texas",
       "lat": 31.26,
       "lon": -98.55,
-      "visitors": 19,
-      "hits": 26
+      "visitors": 24,
+      "hits": 34
     },
     {
       "country": "Japan",
       "province": "Tokyo",
       "lat": 35.68,
       "lon": 139.76,
-      "visitors": 15,
-      "hits": 34
+      "visitors": 19,
+      "hits": 48
     },
     {
       "country": "Bangladesh",
       "province": "Dhaka Division",
       "lat": 23.95,
       "lon": 90.25,
-      "visitors": 14,
-      "hits": 34
+      "visitors": 18,
+      "hits": 40
     },
     {
       "country": "United States",
       "province": "New York",
       "lat": 43.16,
       "lon": -75.84,
-      "visitors": 13,
-      "hits": 23
+      "visitors": 16,
+      "hits": 35
+    },
+    {
+      "country": "United Kingdom",
+      "province": "England",
+      "lat": 52.53,
+      "lon": -1.26,
+      "visitors": 11,
+      "hits": 26
+    },
+    {
+      "country": "Japan",
+      "province": "Kyoto",
+      "lat": 35.01,
+      "lon": 135.77,
+      "visitors": 10,
+      "hits": 17
     },
     {
       "country": "Japan",
@@ -83,36 +99,28 @@
       "hits": 17
     },
     {
-      "country": "United Kingdom",
-      "province": "England",
-      "lat": 52.53,
-      "lon": -1.26,
-      "visitors": 8,
-      "hits": 23
-    },
-    {
       "country": "Japan",
       "province": "Hyōgo",
       "lat": 34.91,
       "lon": 134.86,
-      "visitors": 8,
-      "hits": 17
-    },
-    {
-      "country": "Japan",
-      "province": "Kyoto",
-      "lat": 35.01,
-      "lon": 135.77,
-      "visitors": 8,
-      "hits": 12
+      "visitors": 9,
+      "hits": 18
     },
     {
       "country": "Japan",
       "province": "Shiga",
       "lat": 35.25,
       "lon": 136.11,
+      "visitors": 8,
+      "hits": 22
+    },
+    {
+      "country": "India",
+      "province": "Karnataka",
+      "lat": 14.96,
+      "lon": 75.79,
       "visitors": 7,
-      "hits": 19
+      "hits": 14
     },
     {
       "country": "Italy",
@@ -123,6 +131,14 @@
       "hits": 14
     },
     {
+      "country": "United States",
+      "province": "Virginia",
+      "lat": 37.12,
+      "lon": -78.49,
+      "visitors": 7,
+      "hits": 8
+    },
+    {
       "country": "Brazil",
       "province": "São Paulo",
       "lat": -22.07,
@@ -131,12 +147,44 @@
       "hits": 15
     },
     {
+      "country": "United States",
+      "province": "Oregon",
+      "lat": 43.98,
+      "lon": -120.74,
+      "visitors": 6,
+      "hits": 8
+    },
+    {
+      "country": "Bangladesh",
+      "province": "Barisal Division",
+      "lat": 22.49,
+      "lon": 90.35,
+      "visitors": 5,
+      "hits": 17
+    },
+    {
       "country": "South Korea",
       "province": "Seoul",
       "lat": 37.57,
       "lon": 126.98,
       "visitors": 5,
       "hits": 13
+    },
+    {
+      "country": "Pakistan",
+      "province": "Punjab",
+      "lat": 31,
+      "lon": 72,
+      "visitors": 5,
+      "hits": 12
+    },
+    {
+      "country": "South Korea",
+      "province": "Daejeon",
+      "lat": 36.35,
+      "lon": 127.38,
+      "visitors": 4,
+      "hits": 10
     },
     {
       "country": "South Korea",
@@ -163,20 +211,20 @@
       "hits": 6
     },
     {
-      "country": "United States",
-      "province": "Oregon",
-      "lat": 43.98,
-      "lon": -120.74,
+      "country": "Bangladesh",
+      "province": "Khulna Division",
+      "lat": 22.94,
+      "lon": 89.29,
       "visitors": 4,
-      "hits": 6
+      "hits": 5
     },
     {
       "country": "United States",
-      "province": "Virginia",
-      "lat": 37.12,
-      "lon": -78.49,
+      "province": "Pennsylvania",
+      "lat": 40.97,
+      "lon": -77.73,
       "visitors": 4,
-      "hits": 5
+      "hits": 4
     },
     {
       "country": "United States",
@@ -193,12 +241,20 @@
       "hits": 8
     },
     {
-      "country": "South Korea",
-      "province": "Daejeon",
-      "lat": 36.35,
-      "lon": 127.38,
+      "country": "United States",
+      "province": "Missouri",
+      "lat": 38.76,
+      "lon": -92.56,
       "visitors": 3,
       "hits": 8
+    },
+    {
+      "country": "United States",
+      "province": "Georgia",
+      "lat": 32.33,
+      "lon": -83.11,
+      "visitors": 3,
+      "hits": 7
     },
     {
       "country": "United States",
@@ -210,11 +266,27 @@
     },
     {
       "country": "Bangladesh",
-      "province": "Khulna Division",
-      "lat": 22.94,
-      "lon": 89.29,
+      "province": "Chittagong",
+      "lat": 22.68,
+      "lon": 91.88,
       "visitors": 3,
-      "hits": 4
+      "hits": 6
+    },
+    {
+      "country": "India",
+      "province": "Tamil Nadu",
+      "lat": 11.33,
+      "lon": 78.61,
+      "visitors": 3,
+      "hits": 6
+    },
+    {
+      "country": "United States",
+      "province": "Minnesota",
+      "lat": 45.99,
+      "lon": -94.61,
+      "visitors": 3,
+      "hits": 5
     },
     {
       "country": "United States",
@@ -225,18 +297,34 @@
       "hits": 4
     },
     {
-      "country": "United States",
-      "province": "Pennsylvania",
-      "lat": 40.97,
-      "lon": -77.73,
+      "country": "India",
+      "province": "Andhra Pradesh",
+      "lat": 15.92,
+      "lon": 80.19,
       "visitors": 3,
       "hits": 3
+    },
+    {
+      "country": "United States",
+      "province": "Indiana",
+      "lat": 40.33,
+      "lon": -86.17,
+      "visitors": 2,
+      "hits": 8
     },
     {
       "country": "Bangladesh",
       "province": "Mymensingh Division",
       "lat": 24.89,
       "lon": 90.38,
+      "visitors": 2,
+      "hits": 4
+    },
+    {
+      "country": "Canada",
+      "province": "Alberta",
+      "lat": 55,
+      "lon": -115,
       "visitors": 2,
       "hits": 4
     },
@@ -257,20 +345,52 @@
       "hits": 4
     },
     {
-      "country": "Bangladesh",
-      "province": "Chittagong",
-      "lat": 22.68,
-      "lon": 91.88,
+      "country": "United States",
+      "province": "Kansas",
+      "lat": 38.27,
+      "lon": -98.58,
+      "visitors": 2,
+      "hits": 4
+    },
+    {
+      "country": "Ghana",
+      "province": "Greater Accra",
+      "lat": 5.81,
+      "lon": 0.1,
       "visitors": 2,
       "hits": 3
     },
     {
-      "country": "Pakistan",
-      "province": "Punjab",
-      "lat": 31,
-      "lon": 72,
+      "country": "India",
+      "province": "Uttar Pradesh",
+      "lat": 27.13,
+      "lon": 80.86,
       "visitors": 2,
       "hits": 3
+    },
+    {
+      "country": "Kazakhstan",
+      "province": "Astana",
+      "lat": 51.12,
+      "lon": 71.47,
+      "visitors": 2,
+      "hits": 3
+    },
+    {
+      "country": "Türkiye",
+      "province": "Istanbul",
+      "lat": 41.07,
+      "lon": 29.05,
+      "visitors": 2,
+      "hits": 3
+    },
+    {
+      "country": "Canada",
+      "province": "Ontario",
+      "lat": 50,
+      "lon": -86,
+      "visitors": 2,
+      "hits": 2
     },
     {
       "country": "Malaysia",
@@ -298,17 +418,17 @@
     },
     {
       "country": "United States",
-      "province": "Maryland",
-      "lat": 39.52,
-      "lon": -76.94,
+      "province": "Arkansas",
+      "lat": 35.2,
+      "lon": -92.45,
       "visitors": 2,
       "hits": 2
     },
     {
       "country": "United States",
-      "province": "Minnesota",
-      "lat": 45.99,
-      "lon": -94.61,
+      "province": "Maryland",
+      "lat": 39.52,
+      "lon": -76.94,
       "visitors": 2,
       "hits": 2
     },
@@ -322,6 +442,14 @@
     },
     {
       "country": "United States",
+      "province": "South Carolina",
+      "lat": 33.69,
+      "lon": -80.44,
+      "visitors": 2,
+      "hits": 2
+    },
+    {
+      "country": "United States",
       "province": "Washington",
       "lat": 47.29,
       "lon": -120.21,
@@ -329,12 +457,12 @@
       "hits": 2
     },
     {
-      "country": "Bangladesh",
-      "province": "Barisal Division",
-      "lat": 22.49,
-      "lon": 90.35,
+      "country": "Denmark",
+      "province": "North Denmark",
+      "lat": 56.82,
+      "lon": 9.73,
       "visitors": 1,
-      "hits": 9
+      "hits": 8
     },
     {
       "country": "Sweden",
@@ -345,20 +473,28 @@
       "hits": 8
     },
     {
-      "country": "United States",
-      "province": "Indiana",
-      "lat": 40.33,
-      "lon": -86.17,
-      "visitors": 1,
-      "hits": 7
-    },
-    {
       "country": "Bangladesh",
       "province": "Sylhet Division",
       "lat": 24.74,
       "lon": 91.69,
       "visitors": 1,
       "hits": 5
+    },
+    {
+      "country": "Brazil",
+      "province": "Rio Grande do Sul",
+      "lat": -29.84,
+      "lon": -53.77,
+      "visitors": 1,
+      "hits": 4
+    },
+    {
+      "country": "Saudi Arabia",
+      "province": "Mecca Region",
+      "lat": 21.67,
+      "lon": 41.5,
+      "visitors": 1,
+      "hits": 4
     },
     {
       "country": "Australia",
@@ -369,26 +505,18 @@
       "hits": 3
     },
     {
+      "country": "Italy",
+      "province": "Veneto",
+      "lat": 45.65,
+      "lon": 11.87,
+      "visitors": 1,
+      "hits": 3
+    },
+    {
       "country": "Philippines",
       "province": "National Capital Region",
       "lat": 14.57,
       "lon": 121.03,
-      "visitors": 1,
-      "hits": 3
-    },
-    {
-      "country": "United States",
-      "province": "Georgia",
-      "lat": 32.33,
-      "lon": -83.11,
-      "visitors": 1,
-      "hits": 3
-    },
-    {
-      "country": "United States",
-      "province": "Kansas",
-      "lat": 38.27,
-      "lon": -98.58,
       "visitors": 1,
       "hits": 3
     },
@@ -409,6 +537,22 @@
       "hits": 2
     },
     {
+      "country": "Egypt",
+      "province": "Cairo",
+      "lat": 30.03,
+      "lon": 31.56,
+      "visitors": 1,
+      "hits": 2
+    },
+    {
+      "country": "France",
+      "province": "Pays de la Loire",
+      "lat": 47.66,
+      "lon": -0.82,
+      "visitors": 1,
+      "hits": 2
+    },
+    {
       "country": "Germany",
       "province": "Hesse",
       "lat": 50.61,
@@ -417,26 +561,10 @@
       "hits": 2
     },
     {
-      "country": "Ghana",
-      "province": "Greater Accra",
-      "lat": 5.81,
-      "lon": 0.1,
-      "visitors": 1,
-      "hits": 2
-    },
-    {
       "country": "India",
       "province": "Delhi",
       "lat": 28.63,
       "lon": 77.22,
-      "visitors": 1,
-      "hits": 2
-    },
-    {
-      "country": "Kazakhstan",
-      "province": "Astana",
-      "lat": 51.12,
-      "lon": 71.47,
       "visitors": 1,
       "hits": 2
     },
@@ -453,6 +581,14 @@
       "province": "Gwangju",
       "lat": 35.16,
       "lon": 126.83,
+      "visitors": 1,
+      "hits": 2
+    },
+    {
+      "country": "Uganda",
+      "province": "Central Region",
+      "lat": 0.28,
+      "lon": 32.63,
       "visitors": 1,
       "hits": 2
     },
@@ -489,6 +625,14 @@
       "hits": 1
     },
     {
+      "country": "Australia",
+      "province": "New South Wales",
+      "lat": -32.16,
+      "lon": 147.03,
+      "visitors": 1,
+      "hits": 1
+    },
+    {
       "country": "Austria",
       "province": "Styria",
       "lat": 47.25,
@@ -513,6 +657,22 @@
       "hits": 1
     },
     {
+      "country": "Colombia",
+      "province": "Bolívar",
+      "lat": 9.37,
+      "lon": -74.8,
+      "visitors": 1,
+      "hits": 1
+    },
+    {
+      "country": "Ethiopia",
+      "province": "Tigray",
+      "lat": 13.88,
+      "lon": 39.13,
+      "visitors": 1,
+      "hits": 1
+    },
+    {
       "country": "Germany",
       "province": "Baden-Wurttemberg",
       "lat": 48.54,
@@ -522,9 +682,25 @@
     },
     {
       "country": "Germany",
+      "province": "Bavaria",
+      "lat": 48.95,
+      "lon": 11.4,
+      "visitors": 1,
+      "hits": 1
+    },
+    {
+      "country": "Germany",
       "province": "North Rhine-Westphalia",
       "lat": 51.48,
       "lon": 7.55,
+      "visitors": 1,
+      "hits": 1
+    },
+    {
+      "country": "Ghana",
+      "province": "Ashanti",
+      "lat": 6.8,
+      "lon": -1.52,
       "visitors": 1,
       "hits": 1
     },
@@ -561,6 +737,14 @@
       "hits": 1
     },
     {
+      "country": "Italy",
+      "province": "Tuscany",
+      "lat": 43.46,
+      "lon": 11.14,
+      "visitors": 1,
+      "hits": 1
+    },
+    {
       "country": "Morocco",
       "province": "Souss-Massa",
       "lat": 30.19,
@@ -569,10 +753,26 @@
       "hits": 1
     },
     {
+      "country": "Pakistan",
+      "province": "Azad Kashmir",
+      "lat": 33.84,
+      "lon": 73.8,
+      "visitors": 1,
+      "hits": 1
+    },
+    {
       "country": "Poland",
       "province": "Lesser Poland",
       "lat": 49.79,
       "lon": 20.38,
+      "visitors": 1,
+      "hits": 1
+    },
+    {
+      "country": "South Korea",
+      "province": "Jeollabuk-do",
+      "lat": 35.82,
+      "lon": 127.11,
       "visitors": 1,
       "hits": 1
     },
@@ -594,25 +794,9 @@
     },
     {
       "country": "United States",
-      "province": "Arkansas",
-      "lat": 35.2,
-      "lon": -92.45,
-      "visitors": 1,
-      "hits": 1
-    },
-    {
-      "country": "United States",
       "province": "Mississippi",
       "lat": 32.97,
       "lon": -89.73,
-      "visitors": 1,
-      "hits": 1
-    },
-    {
-      "country": "United States",
-      "province": "Missouri",
-      "lat": 38.76,
-      "lon": -92.56,
       "visitors": 1,
       "hits": 1
     },
@@ -633,10 +817,10 @@
       "hits": 1
     },
     {
-      "country": "United States",
-      "province": "South Carolina",
-      "lat": 33.69,
-      "lon": -80.44,
+      "country": "Vietnam",
+      "province": "Ho Chi Minh City (HCMC)",
+      "lat": 10.77,
+      "lon": 106.72,
       "visitors": 1,
       "hits": 1
     }

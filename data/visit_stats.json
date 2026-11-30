@@ -1,8 +1,8 @@
 {
   "ok": true,
   "since": "2026-10-07",
-  "total_hits": 1056,
-  "unique_visitors": 425,
+  "total_hits": 1308,
+  "unique_visitors": 547,
   "daily": {
     "2026-10-07": {
       "hits": 31,
@@ -193,58 +193,94 @@
       "uniques": 5
     },
     "2026-11-23": {
-      "hits": 18,
-      "uniques": 9
+      "hits": 20,
+      "uniques": 10
+    },
+    "2026-11-24": {
+      "hits": 15,
+      "uniques": 10
+    },
+    "2026-11-25": {
+      "hits": 57,
+      "uniques": 25
+    },
+    "2026-11-26": {
+      "hits": 59,
+      "uniques": 28
+    },
+    "2026-11-27": {
+      "hits": 56,
+      "uniques": 22
+    },
+    "2026-11-28": {
+      "hits": 22,
+      "uniques": 10
+    },
+    "2026-11-29": {
+      "hits": 8,
+      "uniques": 6
+    },
+    "2026-11-30": {
+      "hits": 33,
+      "uniques": 20
     }
   },
   "provinces": {
     "United States / Florida": {
-      "hits": 393,
-      "uniques": 80
+      "hits": 426,
+      "uniques": 88
     },
     "Singapore": {
-      "hits": 76,
-      "uniques": 34
+      "hits": 90,
+      "uniques": 44
     },
     "United States / California": {
-      "hits": 69,
-      "uniques": 39
+      "hits": 83,
+      "uniques": 45
     },
     "United States / Iowa": {
-      "hits": 43,
-      "uniques": 27
-    },
-    "Bangladesh / Dhaka Division": {
-      "hits": 34,
-      "uniques": 14
+      "hits": 52,
+      "uniques": 33
     },
     "Japan / Tokyo": {
-      "hits": 34,
-      "uniques": 15
-    },
-    "Hong Kong": {
-      "hits": 33,
-      "uniques": 21
-    },
-    "United States / Texas": {
-      "hits": 26,
+      "hits": 48,
       "uniques": 19
     },
-    "United Kingdom / England": {
-      "hits": 23,
-      "uniques": 8
+    "Hong Kong": {
+      "hits": 45,
+      "uniques": 26
+    },
+    "Bangladesh / Dhaka Division": {
+      "hits": 40,
+      "uniques": 18
     },
     "United States / New York": {
-      "hits": 23,
-      "uniques": 13
+      "hits": 35,
+      "uniques": 16
+    },
+    "United States / Texas": {
+      "hits": 34,
+      "uniques": 24
+    },
+    "United Kingdom / England": {
+      "hits": 26,
+      "uniques": 11
     },
     "Japan / Shiga": {
-      "hits": 19,
-      "uniques": 7
+      "hits": 22,
+      "uniques": 8
     },
     "Japan / Hyōgo": {
+      "hits": 18,
+      "uniques": 9
+    },
+    "Bangladesh / Barisal Division": {
       "hits": 17,
-      "uniques": 8
+      "uniques": 5
+    },
+    "Japan / Kyoto": {
+      "hits": 17,
+      "uniques": 10
     },
     "Japan / Osaka": {
       "hits": 17,
@@ -258,6 +294,10 @@
       "hits": 15,
       "uniques": 3
     },
+    "India / Karnataka": {
+      "hits": 14,
+      "uniques": 7
+    },
     "Italy / Lombardy": {
       "hits": 14,
       "uniques": 7
@@ -266,25 +306,41 @@
       "hits": 13,
       "uniques": 5
     },
-    "Japan / Kyoto": {
+    "Pakistan / Punjab": {
       "hits": 12,
-      "uniques": 8
+      "uniques": 5
     },
-    "Bangladesh / Barisal Division": {
-      "hits": 9,
+    "South Korea / Daejeon": {
+      "hits": 10,
+      "uniques": 4
+    },
+    "Denmark / North Denmark": {
+      "hits": 8,
       "uniques": 1
     },
     "Macao": {
       "hits": 8,
       "uniques": 3
     },
-    "South Korea / Daejeon": {
-      "hits": 8,
-      "uniques": 3
-    },
     "Sweden / Västra Götaland": {
       "hits": 8,
       "uniques": 1
+    },
+    "United States / Indiana": {
+      "hits": 8,
+      "uniques": 2
+    },
+    "United States / Missouri": {
+      "hits": 8,
+      "uniques": 3
+    },
+    "United States / Oregon": {
+      "hits": 8,
+      "uniques": 6
+    },
+    "United States / Virginia": {
+      "hits": 8,
+      "uniques": 7
     },
     "South Korea / Incheon": {
       "hits": 7,
@@ -294,35 +350,47 @@
       "hits": 7,
       "uniques": 4
     },
+    "United States / Georgia": {
+      "hits": 7,
+      "uniques": 3
+    },
     "United States / Illinois": {
       "hits": 7,
       "uniques": 3
     },
-    "United States / Indiana": {
-      "hits": 7,
-      "uniques": 1
+    "Bangladesh / Chittagong": {
+      "hits": 6,
+      "uniques": 3
+    },
+    "India / Tamil Nadu": {
+      "hits": 6,
+      "uniques": 3
     },
     "United States / Michigan": {
       "hits": 6,
       "uniques": 4
     },
-    "United States / Oregon": {
-      "hits": 6,
+    "Bangladesh / Khulna Division": {
+      "hits": 5,
       "uniques": 4
     },
     "Bangladesh / Sylhet Division": {
       "hits": 5,
       "uniques": 1
     },
-    "United States / Virginia": {
+    "United States / Minnesota": {
       "hits": 5,
-      "uniques": 4
-    },
-    "Bangladesh / Khulna Division": {
-      "hits": 4,
       "uniques": 3
     },
     "Bangladesh / Mymensingh Division": {
+      "hits": 4,
+      "uniques": 2
+    },
+    "Brazil / Rio Grande do Sul": {
+      "hits": 4,
+      "uniques": 1
+    },
+    "Canada / Alberta": {
       "hits": 4,
       "uniques": 2
     },
@@ -330,7 +398,15 @@
       "hits": 4,
       "uniques": 2
     },
+    "Saudi Arabia / Mecca Region": {
+      "hits": 4,
+      "uniques": 1
+    },
     "Switzerland / Zurich": {
+      "hits": 4,
+      "uniques": 2
+    },
+    "United States / Kansas": {
       "hits": 4,
       "uniques": 2
     },
@@ -338,15 +414,31 @@
       "hits": 4,
       "uniques": 3
     },
+    "United States / Pennsylvania": {
+      "hits": 4,
+      "uniques": 4
+    },
     "Australia / Queensland": {
       "hits": 3,
       "uniques": 1
     },
-    "Bangladesh / Chittagong": {
+    "Ghana / Greater Accra": {
       "hits": 3,
       "uniques": 2
     },
-    "Pakistan / Punjab": {
+    "India / Andhra Pradesh": {
+      "hits": 3,
+      "uniques": 3
+    },
+    "India / Uttar Pradesh": {
+      "hits": 3,
+      "uniques": 2
+    },
+    "Italy / Veneto": {
+      "hits": 3,
+      "uniques": 1
+    },
+    "Kazakhstan / Astana": {
       "hits": 3,
       "uniques": 2
     },
@@ -354,17 +446,9 @@
       "hits": 3,
       "uniques": 1
     },
-    "United States / Georgia": {
+    "Türkiye / Istanbul": {
       "hits": 3,
-      "uniques": 1
-    },
-    "United States / Kansas": {
-      "hits": 3,
-      "uniques": 1
-    },
-    "United States / Pennsylvania": {
-      "hits": 3,
-      "uniques": 3
+      "uniques": 2
     },
     "Bangladesh / Rajshahi Division": {
       "hits": 2,
@@ -374,19 +458,23 @@
       "hits": 2,
       "uniques": 1
     },
+    "Canada / Ontario": {
+      "hits": 2,
+      "uniques": 2
+    },
+    "Egypt / Cairo": {
+      "hits": 2,
+      "uniques": 1
+    },
+    "France / Pays de la Loire": {
+      "hits": 2,
+      "uniques": 1
+    },
     "Germany / Hesse": {
       "hits": 2,
       "uniques": 1
     },
-    "Ghana / Greater Accra": {
-      "hits": 2,
-      "uniques": 1
-    },
     "India / Delhi": {
-      "hits": 2,
-      "uniques": 1
-    },
-    "Kazakhstan / Astana": {
       "hits": 2,
       "uniques": 1
     },
@@ -410,15 +498,23 @@
       "hits": 2,
       "uniques": 1
     },
+    "Uganda / Central Region": {
+      "hits": 2,
+      "uniques": 1
+    },
+    "United States / Arkansas": {
+      "hits": 2,
+      "uniques": 2
+    },
     "United States / Maryland": {
       "hits": 2,
       "uniques": 2
     },
-    "United States / Minnesota": {
+    "United States / Oklahoma": {
       "hits": 2,
       "uniques": 2
     },
-    "United States / Oklahoma": {
+    "United States / South Carolina": {
       "hits": 2,
       "uniques": 2
     },
@@ -442,6 +538,10 @@
       "hits": 1,
       "uniques": 1
     },
+    "Australia / New South Wales": {
+      "hits": 1,
+      "uniques": 1
+    },
     "Austria / Styria": {
       "hits": 1,
       "uniques": 1
@@ -454,11 +554,27 @@
       "hits": 1,
       "uniques": 1
     },
+    "Colombia / Bolívar": {
+      "hits": 1,
+      "uniques": 1
+    },
+    "Ethiopia / Tigray": {
+      "hits": 1,
+      "uniques": 1
+    },
     "Germany / Baden-Wurttemberg": {
       "hits": 1,
       "uniques": 1
     },
+    "Germany / Bavaria": {
+      "hits": 1,
+      "uniques": 1
+    },
     "Germany / North Rhine-Westphalia": {
+      "hits": 1,
+      "uniques": 1
+    },
+    "Ghana / Ashanti": {
       "hits": 1,
       "uniques": 1
     },
@@ -478,11 +594,23 @@
       "hits": 1,
       "uniques": 1
     },
+    "Italy / Tuscany": {
+      "hits": 1,
+      "uniques": 1
+    },
     "Morocco / Souss-Massa": {
       "hits": 1,
       "uniques": 1
     },
+    "Pakistan / Azad Kashmir": {
+      "hits": 1,
+      "uniques": 1
+    },
     "Poland / Lesser Poland": {
+      "hits": 1,
+      "uniques": 1
+    },
+    "South Korea / Jeollabuk-do": {
       "hits": 1,
       "uniques": 1
     },
@@ -494,15 +622,7 @@
       "hits": 1,
       "uniques": 1
     },
-    "United States / Arkansas": {
-      "hits": 1,
-      "uniques": 1
-    },
     "United States / Mississippi": {
-      "hits": 1,
-      "uniques": 1
-    },
-    "United States / Missouri": {
       "hits": 1,
       "uniques": 1
     },
@@ -514,22 +634,23 @@
       "hits": 1,
       "uniques": 1
     },
-    "United States / South Carolina": {
+    "Vietnam / Ho Chi Minh City (HCMC)": {
       "hits": 1,
       "uniques": 1
     }
   },
   "pages": {
-    "/index.html": 399,
-    "/sitestats.html": 175,
-    "/hiring.html": 97,
-    "/group.html": 93,
-    "/opensource.html": 67,
-    "/research.html": 64,
-    "/teaching.html": 60,
-    "/publications.html": 58,
-    "/service.html": 43
+    "/index.html": 509,
+    "/sitestats.html": 194,
+    "/hiring.html": 129,
+    "/group.html": 114,
+    "/opensource.html": 90,
+    "/research.html": 84,
+    "/teaching.html": 71,
+    "/publications.html": 67,
+    "/service.html": 48,
+    "/postdoc.html": 2
   },
-  "updated_at": "2026-11-23T14:29:02.000Z",
-  "exported_at": "2026-11-23T22:59:24.105Z"
+  "updated_at": "2026-11-30T23:20:54.000Z",
+  "exported_at": "2026-11-30T23:21:09.562Z"
 }
