@@ -71,6 +71,10 @@
     "lat": 50,
     "lon": -86
   },
+  "Canada / Quebec": {
+    "lat": 52.48,
+    "lon": -71.83
+  },
   "Colombia / Bolívar": {
     "lat": 9.37,
     "lon": -74.8
@@ -131,6 +135,10 @@
     "lat": 14.96,
     "lon": 75.79
   },
+  "India / Maharashtra": {
+    "lat": 19.57,
+    "lon": 76.42
+  },
   "India / Puducherry": {
     "lat": 10.92,
     "lon": 79.81
@@ -142,6 +150,10 @@
   "India / Uttar Pradesh": {
     "lat": 27.13,
     "lon": 80.86
+  },
+  "Italy / Apulia": {
+    "lat": 40.98,
+    "lon": 16.62
   },
   "Italy / Emilia-Romagna": {
     "lat": 44.53,
@@ -167,9 +179,17 @@
     "lat": 34.91,
     "lon": 134.86
   },
+  "Japan / Kanagawa": {
+    "lat": 35.43,
+    "lon": 139.37
+  },
   "Japan / Kyoto": {
     "lat": 35.01,
     "lon": 135.77
+  },
+  "Japan / Okayama": {
+    "lat": 34.86,
+    "lon": 133.78
   },
   "Japan / Osaka": {
     "lat": 34.62,
@@ -202,6 +222,10 @@
   "Netherlands / Flevoland": {
     "lat": 52.45,
     "lon": 5.42
+  },
+  "Netherlands / North Holland": {
+    "lat": 52.72,
+    "lon": 4.82
   },
   "Pakistan / Azad Kashmir": {
     "lat": 33.84,
@@ -242,6 +266,10 @@
   "South Korea / Gwangju": {
     "lat": 35.16,
     "lon": 126.83
+  },
+  "South Korea / Gyeonggi-do": {
+    "lat": 37.29,
+    "lon": 127.05
   },
   "South Korea / Incheon": {
     "lat": 37.46,
@@ -323,6 +351,10 @@
     "lat": 39.52,
     "lon": -76.94
   },
+  "United States / Massachusetts": {
+    "lat": 42.38,
+    "lon": -72.03
+  },
   "United States / Michigan": {
     "lat": 43.62,
     "lon": -84.68
@@ -359,6 +391,10 @@
     "lat": 47.62,
     "lon": -100.54
   },
+  "United States / Ohio": {
+    "lat": 40.23,
+    "lon": -82.69
+  },
   "United States / Oklahoma": {
     "lat": 34.96,
     "lon": -97.27
@@ -374,6 +410,10 @@
   "United States / South Carolina": {
     "lat": 33.69,
     "lon": -80.44
+  },
+  "United States / Tennessee": {
+    "lat": 35.77,
+    "lon": -86.28
   },
   "United States / Texas": {
     "lat": 31.26,
