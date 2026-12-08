@@ -1,8 +1,8 @@
 {
   "ok": true,
   "since": "2026-10-07",
-  "total_hits": 1473,
-  "unique_visitors": 628,
+  "total_hits": 1485,
+  "unique_visitors": 631,
   "daily": {
     "2026-10-07": {
       "hits": 31,
@@ -249,14 +249,14 @@
       "uniques": 9
     },
     "2026-12-07": {
-      "hits": 37,
-      "uniques": 17
+      "hits": 49,
+      "uniques": 20
     }
   },
   "provinces": {
     "United States / Florida": {
-      "hits": 450,
-      "uniques": 96
+      "hits": 454,
+      "uniques": 98
     },
     "Singapore": {
       "hits": 114,
@@ -341,6 +341,10 @@
     "South Korea / Daejeon": {
       "hits": 13,
       "uniques": 5
+    },
+    "United States / Arkansas": {
+      "hits": 12,
+      "uniques": 4
     },
     "United States / Missouri": {
       "hits": 11,
@@ -461,10 +465,6 @@
     "Switzerland / Zurich": {
       "hits": 4,
       "uniques": 2
-    },
-    "United States / Arkansas": {
-      "hits": 4,
-      "uniques": 3
     },
     "United States / Kansas": {
       "hits": 4,
@@ -708,17 +708,17 @@
     }
   },
   "pages": {
-    "/index.html": 575,
-    "/sitestats.html": 210,
+    "/index.html": 577,
+    "/sitestats.html": 212,
     "/hiring.html": 150,
-    "/group.html": 133,
-    "/opensource.html": 103,
-    "/research.html": 92,
-    "/teaching.html": 81,
-    "/publications.html": 72,
-    "/service.html": 55,
+    "/group.html": 134,
+    "/opensource.html": 104,
+    "/research.html": 95,
+    "/teaching.html": 82,
+    "/publications.html": 73,
+    "/service.html": 56,
     "/postdoc.html": 2
   },
-  "updated_at": "2026-12-07T18:47:31.000Z",
-  "exported_at": "2026-12-07T21:14:59.050Z"
+  "updated_at": "2026-12-07T23:11:53.000Z",
+  "exported_at": "2026-12-08T00:55:03.717Z"
 }

@@ -1,16 +1,16 @@
 {
   "since": "2026-10-07",
-  "total_hits": 1473,
-  "unique_visitors": 628,
-  "updated_at": "2026-12-07T21:14:59.050Z",
+  "total_hits": 1485,
+  "unique_visitors": 631,
+  "updated_at": "2026-12-08T00:55:03.717Z",
   "locations": [
     {
       "country": "United States",
       "province": "Florida",
       "lat": 27.76,
       "lon": -81.46,
-      "visitors": 96,
-      "hits": 450
+      "visitors": 98,
+      "hits": 454
     },
     {
       "country": "United States",
@@ -204,6 +204,14 @@
     },
     {
       "country": "United States",
+      "province": "Arkansas",
+      "lat": 35.2,
+      "lon": -92.45,
+      "visitors": 4,
+      "hits": 12
+    },
+    {
+      "country": "United States",
       "province": "Missouri",
       "lat": 38.76,
       "lon": -92.56,
@@ -317,14 +325,6 @@
       "province": "Maharashtra",
       "lat": 19.57,
       "lon": 76.42,
-      "visitors": 3,
-      "hits": 4
-    },
-    {
-      "country": "United States",
-      "province": "Arkansas",
-      "lat": 35.2,
-      "lon": -92.45,
       "visitors": 3,
       "hits": 4
     },
