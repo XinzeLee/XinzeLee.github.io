@@ -47,6 +47,10 @@
     "lat": 24.74,
     "lon": 91.69
   },
+  "Belgium / Flanders": {
+    "lat": 51.04,
+    "lon": 4.24
+  },
   "Brazil / Minas Gerais": {
     "lat": -18.53,
     "lon": -44.16
@@ -283,6 +287,14 @@
     "lat": 37.57,
     "lon": 126.98
   },
+  "South Korea / Ulsan": {
+    "lat": 35.54,
+    "lon": 129.31
+  },
+  "Sri Lanka / Central Province": {
+    "lat": 7.38,
+    "lon": 80.72
+  },
   "Sweden / Västra Götaland": {
     "lat": 58.22,
     "lon": 12.65
@@ -307,6 +319,10 @@
     "lat": 0.28,
     "lon": 32.63
   },
+  "United Arab Emirates / Abu Dhabi": {
+    "lat": 24.34,
+    "lon": 55.1
+  },
   "United Kingdom / England": {
     "lat": 52.53,
     "lon": -1.26
@@ -315,6 +331,10 @@
     "lat": 56.79,
     "lon": -4.11
   },
+  "United States / Alabama": {
+    "lat": 33.26,
+    "lon": -86.83
+  },
   "United States / Arkansas": {
     "lat": 35.2,
     "lon": -92.45
@@ -322,6 +342,10 @@
   "United States / California": {
     "lat": 36.7,
     "lon": -118.76
+  },
+  "United States / District of Columbia": {
+    "lat": 38.89,
+    "lon": -76.99
   },
   "United States / Florida": {
     "lat": 27.76,
@@ -410,6 +434,10 @@
   "United States / South Carolina": {
     "lat": 33.69,
     "lon": -80.44
+  },
+  "United States / South Dakota": {
+    "lat": 44.65,
+    "lon": -100.35
   },
   "United States / Tennessee": {
     "lat": 35.77,

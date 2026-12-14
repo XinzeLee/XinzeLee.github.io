@@ -1,40 +1,40 @@
 {
   "since": "2026-10-07",
-  "total_hits": 1485,
-  "unique_visitors": 631,
-  "updated_at": "2026-12-08T00:55:03.717Z",
+  "total_hits": 1644,
+  "unique_visitors": 708,
+  "updated_at": "2026-12-14T22:02:30.118Z",
   "locations": [
     {
       "country": "United States",
       "province": "Florida",
       "lat": 27.76,
       "lon": -81.46,
-      "visitors": 98,
-      "hits": 454
-    },
-    {
-      "country": "United States",
-      "province": "California",
-      "lat": 36.7,
-      "lon": -118.76,
-      "visitors": 56,
-      "hits": 105
+      "visitors": 101,
+      "hits": 469
     },
     {
       "country": "Singapore",
       "province": "",
       "lat": 1.36,
       "lon": 103.82,
-      "visitors": 55,
-      "hits": 114
+      "visitors": 68,
+      "hits": 149
+    },
+    {
+      "country": "United States",
+      "province": "California",
+      "lat": 36.7,
+      "lon": -118.76,
+      "visitors": 61,
+      "hits": 111
     },
     {
       "country": "United States",
       "province": "Iowa",
       "lat": 41.92,
       "lon": -93.31,
-      "visitors": 38,
-      "hits": 60
+      "visitors": 41,
+      "hits": 64
     },
     {
       "country": "Hong Kong",
@@ -47,16 +47,16 @@
       "province": "Texas",
       "lat": 31.26,
       "lon": -98.55,
-      "visitors": 24,
-      "hits": 34
+      "visitors": 28,
+      "hits": 46
     },
     {
       "country": "Bangladesh",
       "province": "Dhaka Division",
       "lat": 23.95,
       "lon": 90.25,
-      "visitors": 22,
-      "hits": 47
+      "visitors": 23,
+      "hits": 50
     },
     {
       "country": "Japan",
@@ -71,22 +71,38 @@
       "province": "New York",
       "lat": 43.16,
       "lon": -75.84,
-      "visitors": 16,
-      "hits": 35
+      "visitors": 18,
+      "hits": 38
     },
     {
-      "country": "India",
-      "province": "Karnataka",
-      "lat": 14.96,
-      "lon": 75.79,
-      "visitors": 12,
-      "hits": 28
+      "country": "United States",
+      "province": "Oregon",
+      "lat": 43.98,
+      "lon": -120.74,
+      "visitors": 14,
+      "hits": 16
     },
     {
       "country": "United Kingdom",
       "province": "England",
       "lat": 52.53,
       "lon": -1.26,
+      "visitors": 13,
+      "hits": 29
+    },
+    {
+      "country": "United States",
+      "province": "Georgia",
+      "lat": 32.33,
+      "lon": -83.11,
+      "visitors": 13,
+      "hits": 17
+    },
+    {
+      "country": "India",
+      "province": "Karnataka",
+      "lat": 14.96,
+      "lon": 75.79,
       "visitors": 12,
       "hits": 28
     },
@@ -123,12 +139,28 @@
       "hits": 22
     },
     {
+      "country": "South Korea",
+      "province": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98,
+      "visitors": 7,
+      "hits": 22
+    },
+    {
       "country": "Brazil",
       "province": "São Paulo",
       "lat": -22.07,
       "lon": -48.43,
       "visitors": 7,
       "hits": 16
+    },
+    {
+      "country": "Pakistan",
+      "province": "Punjab",
+      "lat": 31,
+      "lon": 72,
+      "visitors": 7,
+      "hits": 15
     },
     {
       "country": "Italy",
@@ -148,27 +180,11 @@
     },
     {
       "country": "South Korea",
-      "province": "Seoul",
-      "lat": 37.57,
-      "lon": 126.98,
+      "province": "Daejeon",
+      "lat": 36.35,
+      "lon": 127.38,
       "visitors": 6,
-      "hits": 14
-    },
-    {
-      "country": "Pakistan",
-      "province": "Punjab",
-      "lat": 31,
-      "lon": 72,
-      "visitors": 6,
-      "hits": 13
-    },
-    {
-      "country": "United States",
-      "province": "Oregon",
-      "lat": 43.98,
-      "lon": -120.74,
-      "visitors": 6,
-      "hits": 8
+      "hits": 15
     },
     {
       "country": "Bangladesh",
@@ -180,11 +196,11 @@
     },
     {
       "country": "South Korea",
-      "province": "Daejeon",
-      "lat": 36.35,
-      "lon": 127.38,
+      "province": "Incheon",
+      "lat": 37.46,
+      "lon": 126.71,
       "visitors": 5,
-      "hits": 13
+      "hits": 8
     },
     {
       "country": "United States",
@@ -204,6 +220,14 @@
     },
     {
       "country": "United States",
+      "province": "South Carolina",
+      "lat": 33.69,
+      "lon": -80.44,
+      "visitors": 5,
+      "hits": 5
+    },
+    {
+      "country": "United States",
       "province": "Arkansas",
       "lat": 35.2,
       "lon": -92.45,
@@ -219,12 +243,12 @@
       "hits": 11
     },
     {
-      "country": "South Korea",
-      "province": "Incheon",
-      "lat": 37.46,
-      "lon": 126.71,
+      "country": "United Arab Emirates",
+      "province": "Abu Dhabi",
+      "lat": 24.34,
+      "lon": 55.1,
       "visitors": 4,
-      "hits": 7
+      "hits": 10
     },
     {
       "country": "Taiwan",
@@ -259,6 +283,14 @@
       "hits": 5
     },
     {
+      "country": "India",
+      "province": "Andhra Pradesh",
+      "lat": 15.92,
+      "lon": 80.19,
+      "visitors": 4,
+      "hits": 4
+    },
+    {
       "country": "United States",
       "province": "Pennsylvania",
       "lat": 40.97,
@@ -275,18 +307,18 @@
       "hits": 15
     },
     {
+      "country": "South Korea",
+      "province": "Gyeonggi-do",
+      "lat": 37.29,
+      "lon": 127.05,
+      "visitors": 3,
+      "hits": 9
+    },
+    {
       "country": "Macao",
       "province": "",
       "visitors": 3,
       "hits": 8
-    },
-    {
-      "country": "United States",
-      "province": "Georgia",
-      "lat": 32.33,
-      "lon": -83.11,
-      "visitors": 3,
-      "hits": 7
     },
     {
       "country": "United States",
@@ -321,6 +353,14 @@
       "hits": 5
     },
     {
+      "country": "Canada",
+      "province": "Ontario",
+      "lat": 50,
+      "lon": -86,
+      "visitors": 3,
+      "hits": 4
+    },
+    {
       "country": "India",
       "province": "Maharashtra",
       "lat": 19.57,
@@ -329,28 +369,20 @@
       "hits": 4
     },
     {
-      "country": "India",
-      "province": "Andhra Pradesh",
-      "lat": 15.92,
-      "lon": 80.19,
-      "visitors": 3,
-      "hits": 3
-    },
-    {
-      "country": "United States",
-      "province": "South Carolina",
-      "lat": 33.69,
-      "lon": -80.44,
-      "visitors": 3,
-      "hits": 3
-    },
-    {
       "country": "Denmark",
       "province": "North Denmark",
       "lat": 56.82,
       "lon": 9.73,
       "visitors": 2,
       "hits": 10
+    },
+    {
+      "country": "Canada",
+      "province": "Quebec",
+      "lat": 52.48,
+      "lon": -71.83,
+      "visitors": 2,
+      "hits": 8
     },
     {
       "country": "United States",
@@ -375,6 +407,14 @@
       "lon": 91.69,
       "visitors": 2,
       "hits": 6
+    },
+    {
+      "country": "United States",
+      "province": "Tennessee",
+      "lat": 35.77,
+      "lon": -86.28,
+      "visitors": 2,
+      "hits": 5
     },
     {
       "country": "Bangladesh",
@@ -450,6 +490,14 @@
     },
     {
       "country": "United States",
+      "province": "Alabama",
+      "lat": 33.26,
+      "lon": -86.83,
+      "visitors": 2,
+      "hits": 3
+    },
+    {
+      "country": "United States",
       "province": "Utah",
       "lat": 39.42,
       "lon": -111.71,
@@ -457,12 +505,12 @@
       "hits": 3
     },
     {
-      "country": "Canada",
-      "province": "Ontario",
-      "lat": 50,
-      "lon": -86,
+      "country": "United States",
+      "province": "Wisconsin",
+      "lat": 44.43,
+      "lon": -89.69,
       "visitors": 2,
-      "hits": 2
+      "hits": 3
     },
     {
       "country": "Malaysia",
@@ -481,6 +529,14 @@
       "hits": 2
     },
     {
+      "country": "Netherlands",
+      "province": "North Holland",
+      "lat": 52.72,
+      "lon": 4.82,
+      "visitors": 2,
+      "hits": 2
+    },
+    {
       "country": "United Kingdom",
       "province": "Scotland",
       "lat": 56.79,
@@ -490,9 +546,25 @@
     },
     {
       "country": "United States",
+      "province": "District of Columbia",
+      "lat": 38.89,
+      "lon": -76.99,
+      "visitors": 2,
+      "hits": 2
+    },
+    {
+      "country": "United States",
       "province": "Maryland",
       "lat": 39.52,
       "lon": -76.94,
+      "visitors": 2,
+      "hits": 2
+    },
+    {
+      "country": "United States",
+      "province": "Mississippi",
+      "lat": 32.97,
+      "lon": -89.73,
       "visitors": 2,
       "hits": 2
     },
@@ -525,6 +597,14 @@
       "province": "Apulia",
       "lat": 40.98,
       "lon": 16.62,
+      "visitors": 1,
+      "hits": 6
+    },
+    {
+      "country": "Sri Lanka",
+      "province": "Central Province",
+      "lat": 7.38,
+      "lon": 80.72,
       "visitors": 1,
       "hits": 6
     },
@@ -585,14 +665,6 @@
       "hits": 3
     },
     {
-      "country": "United States",
-      "province": "Tennessee",
-      "lat": 35.77,
-      "lon": -86.28,
-      "visitors": 1,
-      "hits": 3
-    },
-    {
       "country": "Bangladesh",
       "province": "Rajshahi Division",
       "lat": 24.63,
@@ -605,14 +677,6 @@
       "province": "British Columbia",
       "lat": 55,
       "lon": -125,
-      "visitors": 1,
-      "hits": 2
-    },
-    {
-      "country": "Canada",
-      "province": "Quebec",
-      "lat": 52.48,
-      "lon": -71.83,
       "visitors": 1,
       "hits": 2
     },
@@ -666,9 +730,9 @@
     },
     {
       "country": "United States",
-      "province": "Wisconsin",
-      "lat": 44.43,
-      "lon": -89.69,
+      "province": "South Dakota",
+      "lat": 44.65,
+      "lon": -100.35,
       "visitors": 1,
       "hits": 2
     },
@@ -709,6 +773,14 @@
       "province": "Rangpur Division",
       "lat": 25.64,
       "lon": 89.08,
+      "visitors": 1,
+      "hits": 1
+    },
+    {
+      "country": "Belgium",
+      "province": "Flanders",
+      "lat": 51.04,
+      "lon": 4.24,
       "visitors": 1,
       "hits": 1
     },
@@ -809,14 +881,6 @@
       "hits": 1
     },
     {
-      "country": "Netherlands",
-      "province": "North Holland",
-      "lat": 52.72,
-      "lon": 4.82,
-      "visitors": 1,
-      "hits": 1
-    },
-    {
       "country": "Pakistan",
       "province": "Azad Kashmir",
       "lat": 33.84,
@@ -834,17 +898,17 @@
     },
     {
       "country": "South Korea",
-      "province": "Gyeonggi-do",
-      "lat": 37.29,
-      "lon": 127.05,
+      "province": "Jeollabuk-do",
+      "lat": 35.82,
+      "lon": 127.11,
       "visitors": 1,
       "hits": 1
     },
     {
       "country": "South Korea",
-      "province": "Jeollabuk-do",
-      "lat": 35.82,
-      "lon": 127.11,
+      "province": "Ulsan",
+      "lat": 35.54,
+      "lon": 129.31,
       "visitors": 1,
       "hits": 1
     },
@@ -861,14 +925,6 @@
       "province": "Massachusetts",
       "lat": 42.38,
       "lon": -72.03,
-      "visitors": 1,
-      "hits": 1
-    },
-    {
-      "country": "United States",
-      "province": "Mississippi",
-      "lat": 32.97,
-      "lon": -89.73,
       "visitors": 1,
       "hits": 1
     },
