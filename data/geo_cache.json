@@ -59,6 +59,10 @@
     "lat": -29.84,
     "lon": -53.77
   },
+  "Brazil / Santa Catarina": {
+    "lat": -27.06,
+    "lon": -51.11
+  },
   "Brazil / São Paulo": {
     "lat": -22.07,
     "lon": -48.43
@@ -106,6 +110,10 @@
   "Germany / Bavaria": {
     "lat": 48.95,
     "lon": 11.4
+  },
+  "Germany / Bremen": {
+    "lat": 53.14,
+    "lon": 8.69
   },
   "Germany / Hesse": {
     "lat": 50.61,
@@ -263,6 +271,10 @@
     "lat": 21.67,
     "lon": 41.5
   },
+  "Saudi Arabia / Riyadh Region": {
+    "lat": 23.33,
+    "lon": 45.33
+  },
   "Singapore": {
     "lat": 1.36,
     "lon": 103.82
@@ -398,6 +410,10 @@
   "United States / Missouri": {
     "lat": 38.76,
     "lon": -92.56
+  },
+  "United States / Nebraska": {
+    "lat": 41.74,
+    "lon": -99.59
   },
   "United States / Nevada": {
     "lat": 39.52,
