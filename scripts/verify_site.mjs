@@ -28,6 +28,9 @@ for (const file of allPages) {
     if (!url || /^(https?:|mailto:|data:)/.test(url)) continue;
     const decoded = decodeURIComponent(url);
     const target = path.resolve(root, path.dirname(file), decoded);
+    if (path.relative(root, target).split(path.sep).includes(".legacy")) {
+      errors.push(`${file}: references local-only figure ${decoded}`);
+    }
     if (!fs.existsSync(target)) errors.push(`${file}: missing ${decoded}`);
   }
 }
@@ -112,9 +115,9 @@ for (const content of [
   "David Setor Agogo-Mawuli",
   "Outstanding Mentor Award (2026) - David Setor Agogo-Mawuli",
   "Anna Corbitt",
-  "assets/teaching_awards_2026.jpg",
-  "assets/teaching_grad.jpg",
-  "assets/teaching_reu.jpg",
+  "assets/teaching_awards_2026.webp",
+  "assets/teaching_grad.webp",
+  "assets/teaching_reu.webp",
   "assets/grad_course_outcome.mp4",
 ]) {
   if (!teaching.includes(content)) errors.push(`Teaching page is missing ${content}`);
@@ -178,12 +181,12 @@ for (const title of [
   if (!research.includes(title)) errors.push(`Research page is missing highlight: ${title}`);
 }
 for (const marker of [
-  "assets/research/DAB-Modulation/Slide1.PNG",
-  "assets/research/PANN/Slide1.PNG",
-  "assets/research/PE-GPT/Slide1.PNG",
-  "assets/research/NREE/Fig0-1.jpg",
+  "assets/research/DAB-Modulation/Slide1.webp",
+  "assets/research/PANN/Slide1.webp",
+  "assets/research/PE-GPT/Slide1.webp",
+  "assets/research/NREE/Fig0-1.webp",
   "assets/research/power%20semiconductor/implantation/",
-  "assets/research/Fundamentals%20of%20AI%20for%20PE/Picture0.png",
+  "assets/research/Fundamentals%20of%20AI%20for%20PE/Picture0.webp",
   "assets/pe-gpt.mp4",
   "type=\"video/mp4\"",
   "data-aspect=\"portrait\"",
@@ -267,6 +270,9 @@ for (const marker of [
 if (!/<a href="group\.html"[^>]*>Group<\/a>/.test(groupPage)) errors.push("Nav label for group.html must stay Group");
 
 const gitignore = fs.readFileSync(path.join(root, ".gitignore"), "utf8");
+if (!gitignore.split(/\r?\n/).includes("/.legacy/")) {
+  errors.push(".gitignore must exclude the local .legacy archive");
+}
 if (!/^hosting\/\*$/m.test(gitignore) || !/^!hosting\/README\.md$/m.test(gitignore)) {
   errors.push(".gitignore must ignore hosting/* while keeping hosting/README.md");
 }

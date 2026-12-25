@@ -38,7 +38,7 @@ function sidebar(active) {
   return `<button class="mobile-toggle" type="button" data-nav-toggle aria-label="Open navigation" aria-expanded="false">☰</button>
     <div class="overlay" data-nav-close></div>
     <aside class="sidebar" aria-label="Profile and main navigation">
-      <a href="index.html">${picture("assets/XZL_photo.png", 'class="profile-photo" alt="Portrait of Xinze Li" width="154" height="154"')}</a>
+      <a href="index.html">${picture("assets/XZL_photo.webp", 'class="profile-photo" alt="Portrait of Xinze Li" width="154" height="154"')}</a>
       <div class="identity">
         <p class="identity__name">Xinze Li</p>
         <p class="identity__role">Assistant Professor<br>Electrical &amp; Computer Engineering<br>Florida State University</p>
@@ -184,7 +184,7 @@ const group = layout({
     <section class="section" id="phd-students">
       <h2 class="rule-title">Ph.D. Students</h2>
       <article class="group-member" aria-labelledby="sagar-name">
-        ${picture("assets/sagar.jpg", 'class="group-member__photo" alt="Portrait of Sagar Kumar Das" width="1024" height="1248"')}
+        ${picture("assets/sagar.webp", 'class="group-member__photo" alt="Portrait of Sagar Kumar Das" width="1024" height="1248"')}
         <div class="group-member__bio">
           <h3 id="sagar-name">Sagar Kumar Das</h3>
           <p class="group-member__role">Incoming Ph.D. student · Spring 2027</p>
@@ -203,7 +203,7 @@ function assetUrl(relativePath) {
   return relativePath.split("/").map(encodeURIComponent).join("/");
 }
 
-// Keep the original as the compatibility fallback and full-resolution lightbox URL.
+// WebP serves as the fallback and enlarged view. Prefer a smaller AVIF when available.
 function picture(src, attributes) {
   const img = `<img src="${assetUrl(src)}" ${attributes}>`;
   const base = src.slice(0, -path.extname(src).length);
@@ -280,7 +280,7 @@ function researchHighlight({ title, images = [], groups = null, video = null, pa
 const researchHighlights = [
   researchHighlight({
     title: "One-stop AI-based solutions for the modulation design of dual-active-bridge converters, 2020~2023",
-    images: [1, 2, 3, 4, 5, 6].map(n => `assets/research/DAB-Modulation/Slide${n}.PNG`),
+    images: [1, 2, 3, 4, 5, 6].map(n => `assets/research/DAB-Modulation/Slide${n}.webp`),
     papers: [
       'X. Li, X. Zhang, F. Lin, C. Sun and K. Mao, "Artificial-Intelligence-Based Triple Phase Shift Modulation for Dual Active Bridge Converter With Minimized Current Stress," in IEEE Journal of Emerging and Selected Topics in Power Electronics, vol. 11, no. 4, pp. 4430-4441, Aug. 2023, doi: 10.1109/JESTPE.2021.3105522.',
       'F. Lin, X. Zhang, X. Li, C. Sun, W. Cai and Z. Zhang, "Automatic Triple Phase-Shift Modulation for DAB Converter With Minimized Power Loss," in IEEE Transactions on Industry Applications, vol. 58, no. 3, pp. 3840-3851, May-June 2022, doi: 10.1109/TIA.2021.3136501.',
@@ -291,7 +291,7 @@ const researchHighlights = [
   }),
   researchHighlight({
     title: "Physics-in-architecture neural networks (PANN) for time-domain modeling of power converters, 2023~Now",
-    images: [1, 2, 3, 4, 5, 6, 7].map(n => `assets/research/PANN/Slide${n}.PNG`),
+    images: [1, 2, 3, 4, 5, 6, 7].map(n => `assets/research/PANN/Slide${n}.webp`),
     papers: [
       'X. Li et al., "Temporal Modeling for Power Converters With Physics-in-Architecture Recurrent Neural Network," in IEEE Trans. on Ind. Electron., vol. 71, no. 11, pp. 14111-14123, Nov. 2024.',
       'X. Li, F. Lin, X. Zhang, H. Ma and F. Blaabjerg, "Data-Light Physics-Informed Modeling for the Modulation Optimization of a Dual-Active-Bridge Converter," in IEEE Trans. on Power Electron., vol. 39, no. 7, pp. 8770-8785, July 2024.',
@@ -302,7 +302,7 @@ const researchHighlights = [
   }),
   researchHighlight({
     title: "PE-GPT – the first AI agent in Power Electronics, 2023~Now",
-    images: [1, 2, 3, 4].map(n => `assets/research/PE-GPT/Slide${n}.PNG`),
+    images: [1, 2, 3, 4].map(n => `assets/research/PE-GPT/Slide${n}.webp`),
     video: "assets/pe-gpt.mp4",
     papers: [
       'F. Lin, X. Li, W. Lei, J. J. Rodriguez-Andina, J. M. Guerrero, C. Wen, X. Zhang and H. Ma, "PE-GPT: A New Paradigm for Power Electronics Design," in IEEE Transactions on Industrial Electronics, vol. 72, no. 4, pp. 3778-3791, 2024, doi: 10.1109/TIE.2024.3454408.',
@@ -312,12 +312,12 @@ const researchHighlights = [
     title: "Quantum computing for smart grid – cover story of Nature Review Electrical Engineering, 2026",
     aspect: "portrait",
     images: [
-      "assets/research/NREE/Fig0-1.jpg",
-      "assets/research/NREE/Fig0-2.jpg",
-      "assets/research/NREE/Fig1.jpg",
-      "assets/research/NREE/Fig2.jpg",
-      "assets/research/NREE/Fig3.jpg",
-      "assets/research/NREE/Table2.jpg",
+      "assets/research/NREE/Fig0-1.webp",
+      "assets/research/NREE/Fig0-2.webp",
+      "assets/research/NREE/Fig1.webp",
+      "assets/research/NREE/Fig2.webp",
+      "assets/research/NREE/Fig3.webp",
+      "assets/research/NREE/Table2.webp",
     ],
     papers: [
       'F. Lin, Z. Wang, C. Ren, X. Li, J. J. Rodríguez-Andina, S. Vazquez, H. A. Mantooth, M. Skoglund, T. van der Laan and M. Usman, "Quantum computing for smart grid," Nature Reviews Electrical Engineering, pp. 1-15, 2026, doi: 10.1038/s44287-026-00295-6.',
@@ -329,24 +329,24 @@ const researchHighlights = [
       {
         label: "Ion implantation",
         images: [
-          "assets/research/power semiconductor/implantation/center_depth_profile.png",
-          "assets/research/power semiconductor/implantation/pinn_error_map.png",
-          "assets/research/power semiconductor/implantation/pinn_prediction_map.png",
+          "assets/research/power semiconductor/implantation/center_depth_profile.webp",
+          "assets/research/power semiconductor/implantation/pinn_error_map.webp",
+          "assets/research/power semiconductor/implantation/pinn_prediction_map.webp",
         ],
       },
       {
         label: "Annealing",
         images: [
-          "assets/research/power semiconductor/annealing/pinn_error_log10_map.png",
-          "assets/research/power semiconductor/annealing/pinn_prediction_log10.png",
-          "assets/research/power semiconductor/annealing/tcad_target_log10.png",
+          "assets/research/power semiconductor/annealing/pinn_error_log10_map.webp",
+          "assets/research/power semiconductor/annealing/pinn_prediction_log10.webp",
+          "assets/research/power semiconductor/annealing/tcad_target_log10.webp",
         ],
       },
     ],
   }),
   researchHighlight({
     title: "Fundamentals of AI for power electronics – a comprehensive guideline from practitioners, 2026",
-    images: [0, 1, 2, 3, 4, 5, 6, 7].map(n => `assets/research/Fundamentals of AI for PE/Picture${n}.png`),
+    images: [0, 1, 2, 3, 4, 5, 6, 7].map(n => `assets/research/Fundamentals of AI for PE/Picture${n}.webp`),
     papers: [
       'X. Li et al., "Fundamentals of Artificial Intelligence for Power Electronics," IEEE Transactions on Industrial Electronics, 2026.',
     ],
@@ -385,7 +385,7 @@ const teaching = layout({
     <header class="page-header"><p class="eyebrow">Learning by building</p><h1>Teaching</h1></header>
     <section><h2 class="rule-title">Courses</h2><article class="card card--accent"><h3>Fundamentals of AI for Power Electronics Design</h3><p class="muted">University of Arkansas · Graduate course · 3 credits · 40 hours</p><p>Topics include metaheuristic optimization, machine learning, generative-AI engineering, reinforcement learning for control, and project-based implementation.</p>
       <div class="section-media">
-        <figure class="media-card">${picture("assets/teaching_grad.jpg", 'alt="Teaching Fundamentals of AI for Power Electronics Design"')}<figcaption>Fundamentals of AI for Power Electronics Design</figcaption></figure>
+        <figure class="media-card">${picture("assets/teaching_grad.webp", 'alt="Teaching Fundamentals of AI for Power Electronics Design"')}<figcaption>Fundamentals of AI for Power Electronics Design</figcaption></figure>
         <div class="media-card"><video controls playsinline preload="none" poster="assets/grad_course_outcome.webp"><source src="assets/grad_course_outcome.mp4" type="video/mp4">Your browser does not support video.</video><div class="media-card__caption">Graduate-course outcome: Fundamentals of AI for Power Electronics Design</div></div>
       </div>
     </article></section>
@@ -395,13 +395,13 @@ const teaching = layout({
           <div class="mentee"><dt>David Setor Agogo-Mawuli · 2024–Present</dt><dd>AI-based reliability analysis and layout optimization for SiC power modules.</dd></div>
           <div class="mentee"><dt>Anna Corbitt · 2025–Present</dt><dd>Energy-efficient remaining-useful-life prediction for traction inverters.</dd></div>
         </dl>
-        <div class="section-media"><figure class="media-card">${picture("assets/teaching_awards_2026.jpg", 'alt="Outstanding Mentor Award with David Setor Agogo-Mawuli" loading="lazy"')}<figcaption>Outstanding Mentor Award (2026) - David Setor Agogo-Mawuli</figcaption></figure></div>
+        <div class="section-media"><figure class="media-card">${picture("assets/teaching_awards_2026.webp", 'alt="Outstanding Mentor Award with David Setor Agogo-Mawuli" loading="lazy"')}<figcaption>Outstanding Mentor Award (2026) - David Setor Agogo-Mawuli</figcaption></figure></div>
       </div>
     </section>
     <section><h2 class="rule-title">REU Students</h2>
       <div class="teaching-split">
         <p>Supervised four NSF Research Experiences for Undergraduates students in AI for power-electronics design; student work led to a technical paper at IEEE DMC 2025.</p>
-        <div class="section-media"><figure class="media-card">${picture("assets/teaching_reu.jpg", 'alt="Mentoring REU students" loading="lazy"')}<figcaption>Mentoring REU students</figcaption></figure></div>
+        <div class="section-media"><figure class="media-card">${picture("assets/teaching_reu.webp", 'alt="Mentoring REU students" loading="lazy"')}<figcaption>Mentoring REU students</figcaption></figure></div>
       </div>
     </section>
     <section><h2 class="rule-title">Initiatives &amp; Service</h2><div class="stack-list">
@@ -413,7 +413,7 @@ const teaching = layout({
           <li><a href="https://github.com/XinzeLee/traction-inverter-explorer">Traction Inverter Explorer</a></li>
           <li><a href="https://github.com/XinzeLee/AI4PE-explorer">AI4PE Explorer</a></li>
         </ul>
-        <figure class="media-card education-preview">${picture("assets/ai4pe-explorer.png", 'alt="AI4PE Explorer showing an interactive 3D dual-active-bridge converter and its high-frequency transformer" width="1440" height="900" loading="lazy"')}<figcaption>AI4PE Explorer: an interactive view of a dual-active-bridge converter and illustrative demonstration of AI in power electronics.</figcaption></figure>
+        <figure class="media-card education-preview">${picture("assets/ai4pe-explorer.webp", 'alt="AI4PE Explorer showing an interactive 3D dual-active-bridge converter and its high-frequency transformer" width="1440" height="900" loading="lazy"')}<figcaption>AI4PE Explorer: an interactive view of a dual-active-bridge converter and illustrative demonstration of AI in power electronics.</figcaption></figure>
       </article>
     </div></section>`
 });

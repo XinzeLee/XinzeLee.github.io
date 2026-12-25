@@ -9,3 +9,6 @@ hosting/*
 *.pem
 .wrangler/
 node_modules/
+
+# Local archive of original figures, excluded from the published site.
+/.legacy/
