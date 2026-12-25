@@ -459,6 +459,8 @@ p { margin: .55rem 0 1rem; }
 .session__description { margin: .65rem 0 0; font-size: .875rem; line-height: 1.7; }
 .session__description a { font-weight: 600; }
 .group-member { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 1.75rem; align-items: start; }
+/* Keep the portrait and its source elements in a single grid cell. */
+.group-member > picture { display: block; min-width: 0; }
 .group-member__photo { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--radius); }
 .group-member__bio { font-size: .875rem; line-height: 1.7; }
 .group-member__bio h3 { margin: 0 0 .3rem; font-size: 1.3rem; }
