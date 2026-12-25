@@ -9,6 +9,7 @@ const previewStyle = new URLSearchParams(location.search).get("markers");
 const style = markerStyles[previewStyle] || markerStyles[defaultMarkerStyle];
 let visualization;
 let currentMarkers = [];
+let lastSnapshot;
 
 const formatDate = (value, month) => {
   const date = new Date(value);
@@ -47,6 +48,11 @@ function showFallback(error) {
 
 function render(stats) {
   if (!stats) return;
+  // A fresh weekly snapshot usually matches the page. Keep the existing
+  // markers, tooltip, and accessible list in that case.
+  const snapshot = JSON.stringify(stats);
+  if (snapshot === lastSnapshot) return;
+  lastSnapshot = snapshot;
   document.querySelectorAll("[data-stat]").forEach(node => {
     const key = node.getAttribute("data-stat");
     if (key in stats) node.textContent = formatCount(stats[key]);

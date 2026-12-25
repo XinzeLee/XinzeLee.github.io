@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Keep versioned asset hashes identical on Windows and GitHub Pages.
+assets/**/*.js text eol=lf
+assets/**/*.css text eol=lf

@@ -39,28 +39,32 @@
 
   const search = document.querySelector("[data-publication-search]");
   const filterButtons = [...document.querySelectorAll("[data-publication-filter]")];
-  const citations = [...document.querySelectorAll("[data-citation]")];
-  const sections = [...document.querySelectorAll("[data-publication-section]")];
+  const sections = [...document.querySelectorAll("[data-publication-section]")].map(section => ({
+    section,
+    category: section.dataset.category,
+    count: section.querySelector("[data-visible-count]"),
+    citations: [...section.querySelectorAll("[data-citation]")].map(node => ({
+      node, text: node.textContent.toLocaleLowerCase(),
+    })),
+  }));
   const empty = document.querySelector("[data-publication-empty]");
   let activeCategory = "all";
 
   function filterPublications() {
-    if (!citations.length) return;
     const query = (search?.value || "").trim().toLocaleLowerCase();
     let visibleTotal = 0;
 
-    citations.forEach(citation => {
-      const matchesCategory =
-        activeCategory === "all" || citation.dataset.category === activeCategory;
-      const matchesQuery = !query || citation.textContent.toLocaleLowerCase().includes(query);
-      citation.hidden = !(matchesCategory && matchesQuery);
-      if (!citation.hidden) visibleTotal += 1;
-    });
-
-    sections.forEach(section => {
-      const visible = section.querySelectorAll("[data-citation]:not([hidden])").length;
-      section.hidden = visible === 0;
-      section.querySelector("[data-visible-count]")?.replaceChildren(String(visible));
+    sections.forEach(({ section, category, count, citations }) => {
+      const selected = activeCategory === "all" || category === activeCategory;
+      let visible = 0;
+      citations.forEach(({ node, text }) => {
+        const matches = selected && text.includes(query);
+        if (node.hidden === matches) node.hidden = !matches;
+        if (matches) visible++;
+      });
+      visibleTotal += visible;
+      if (section.hidden !== (visible === 0)) section.hidden = visible === 0;
+      if (count && count.textContent !== String(visible)) count.textContent = String(visible);
     });
     if (empty) empty.hidden = visibleTotal !== 0;
   }
@@ -187,7 +191,7 @@
     lightboxStage.replaceChildren();
     if (sourceImg) {
       const img = document.createElement("img");
-      img.src = sourceImg.currentSrc || sourceImg.src;
+      img.src = sourceImg.src;
       img.alt = sourceImg.alt || "Enlarged research figure";
       lightboxStage.appendChild(img);
     } else if (sourceVideo) {

@@ -612,10 +612,11 @@ export function createGlobe(container, {
     }
   };
 
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const animate = () => {
-    let needsRender = false;
     const threshold = 0.01;
-    if (!isDragging && !pinned && rotationSpeed !== 0 && (!stopOnHover || !isHovering)) {
+    const rotating = !reducedMotion.matches && !isDragging && !pinned && rotationSpeed !== 0 && !isHovering;
+    if (rotating) {
       targetRotation.x += rotationSpeed * 0.01;
     }
     if (!isDragging && smoothingN > 0) {
@@ -632,21 +633,19 @@ export function createGlobe(container, {
     }
     const dx = targetRotation.x - rotation.x;
     const dy = targetRotation.y - rotation.y;
-    if (Math.abs(dx) > threshold || Math.abs(dy) > threshold || rotationSpeed !== 0 || isDragging) {
+    // Stop drawing once a hovered or pinned globe settles.
+    const settling = Math.abs(dx) > 0.0001 || Math.abs(dy) > 0.0001;
+    if (settling) {
       rotation.x += dx * lerpFactor;
       rotation.y += dy * lerpFactor;
       rotation.y = Math.max(-Math.PI / 2, Math.min(Math.PI / 2, rotation.y));
-      needsRender = true;
-    }
-    if (needsRender || rotationSpeed !== 0 || isDragging) {
       globeGroup.rotation.y = rotation.x;
       globeGroup.rotation.x = rotation.y;
       renderer.render(scene, camera);
     }
     if (!paused) updateTooltip();
-    const hasVelocity = Math.abs(velocity.x) > threshold || Math.abs(velocity.y) > threshold;
-    const hasLerpDelta = Math.abs(dx) > threshold || Math.abs(dy) > threshold;
-    const needsContinue = !paused && (isDragging || rotationSpeed !== 0 || hasVelocity || hasLerpDelta);
+    const hasVelocity = smoothingN > 0 && (Math.abs(velocity.x) > threshold || Math.abs(velocity.y) > threshold);
+    const needsContinue = !paused && (rotating || (!isDragging && hasVelocity) || settling);
     animationFrameId = needsContinue ? requestAnimationFrame(animate) : null;
   };
 
@@ -688,6 +687,7 @@ export function createGlobe(container, {
   canvas.addEventListener("webglcontextrestored", handleContextRestored);
   window.addEventListener("pageshow", onPageShow);
   document.addEventListener("visibilitychange", onVisibility);
+  reducedMotion.addEventListener("change", startAnimation);
   const viewObserver = new IntersectionObserver(entries => {
     onScreen = entries.some(entry => entry.isIntersecting);
     syncPlayback();
@@ -767,13 +767,17 @@ export function createGlobe(container, {
       targetRotation.y = Math.max(-Math.PI / 2, Math.min(Math.PI / 2, targetRotation.y));
       velocity.x = dx * sensitivity * 0.3;
       velocity.y = dy * sensitivity * 0.3;
+      startAnimation();
       lastPointerX = event.clientX;
       lastPointerY = event.clientY;
       return;
     }
     if (event.pointerType !== "mouse") return;
     const { onGlobe, marker } = pick(event);
-    if (stopOnHover) isHovering = onGlobe;
+    if (stopOnHover && isHovering !== onGlobe) {
+      isHovering = onGlobe;
+      startAnimation();
+    }
     canvas.style.cursor = marker ? "pointer" : "grab";
     if (!pinned) showTooltip(marker);
   };
@@ -781,6 +785,7 @@ export function createGlobe(container, {
   const handlePointerUp = event => {
     if (event.pointerId !== dragPointerId) return;
     isDragging = false;
+    startAnimation();
     dragPointerId = null;
     if (canvas.hasPointerCapture(event.pointerId)) canvas.releasePointerCapture(event.pointerId);
     canvas.style.cursor = "grab";
@@ -801,6 +806,7 @@ export function createGlobe(container, {
   const handlePointerLeave = event => {
     if (event.pointerType !== "mouse" || isDragging) return;
     isHovering = false;
+    startAnimation();
     canvas.style.cursor = "grab";
     if (!pinned) showTooltip(null);
   };
@@ -811,13 +817,19 @@ export function createGlobe(container, {
   canvas.addEventListener("pointercancel", handlePointerUp);
   canvas.addEventListener("pointerleave", handlePointerLeave);
 
+  let renderedWidth = containerWidth;
+  let renderedHeight = containerHeight;
   const resizeObserver = new ResizeObserver(() => {
     const newWidth = container.clientWidth || container.offsetWidth || 800;
     const newHeight = container.clientHeight || container.offsetHeight || 600;
+    if (newWidth === renderedWidth && newHeight === renderedHeight) return;
+    renderedWidth = newWidth;
+    renderedHeight = newHeight;
     camera.aspect = newWidth / newHeight;
     camera.updateProjectionMatrix();
     renderer.setSize(newWidth, newHeight);
     updateMarkers();
+    startAnimation();
     camera.position.set(0, 0, 2.5 / scaleMultiplier);
     camera.lookAt(0, 0, 0);
     renderer.render(scene, camera);
@@ -831,12 +843,14 @@ export function createGlobe(container, {
     setMarkers(markers) {
       markerConfig.markers = markers;
       updateMarkers();
+      startAnimation();
       if (!contextLost) renderer.render(scene, camera);
     },
     destroy() {
       paused = true;
       if (animationFrameId !== null) cancelAnimationFrame(animationFrameId);
       document.removeEventListener("visibilitychange", onVisibility);
+      reducedMotion.removeEventListener("change", startAnimation);
       clearTimeout(recoveryTimeout);
       window.removeEventListener("pageshow", onPageShow);
       canvas.removeEventListener("webglcontextlost", handleContextLost);

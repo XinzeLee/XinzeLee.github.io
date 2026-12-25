@@ -38,7 +38,7 @@ function sidebar(active) {
   return `<button class="mobile-toggle" type="button" data-nav-toggle aria-label="Open navigation" aria-expanded="false">☰</button>
     <div class="overlay" data-nav-close></div>
     <aside class="sidebar" aria-label="Profile and main navigation">
-      <a href="index.html"><img class="profile-photo" src="assets/XZL_photo.png" alt="Portrait of Xinze Li"></a>
+      <a href="index.html">${picture("assets/XZL_photo.png", 'class="profile-photo" alt="Portrait of Xinze Li" width="154" height="154"')}</a>
       <div class="identity">
         <p class="identity__name">Xinze Li</p>
         <p class="identity__role">Assistant Professor<br>Electrical &amp; Computer Engineering<br>Florida State University</p>
@@ -71,6 +71,8 @@ function layout({ title, description, active, content, schema = "", head = "", s
   <meta property="og:type" content="website">
   ${schema}
   <link rel="stylesheet" href="${versionedAsset("assets/redesign.css")}">${head}
+  <script src="${versionedAsset("assets/site.js")}" defer></script>
+  <script src="${versionedAsset("assets/formula-stream.js")}" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -78,8 +80,6 @@ function layout({ title, description, active, content, schema = "", head = "", s
     ${sidebar(active)}
     <main class="main-content" id="main-content">${content}${footer()}</main>
   </div>
-  <script src="${versionedAsset("assets/site.js")}"></script>
-  <script src="${versionedAsset("assets/formula-stream.js")}"></script>
   <script src="assets/counter.js" defer></script>${scripts}
 </body>
 </html>
@@ -165,8 +165,8 @@ const home = layout({
 
     <section class="section page-notes" id="page-notes">
       <h2 class="rule-title">Page Notes</h2>
-      <details class="page-note"><summary>AI-generated page note</summary><video controls playsinline preload="metadata"><source src="assets/intro.mp4" type="video/mp4">Your browser does not support video.</video></details>
-      <details class="page-note"><summary>How the site was generated (legacy version)</summary><video controls playsinline preload="metadata"><source src="assets/website_gen.mp4" type="video/mp4">Your browser does not support video.</video></details>
+      <details class="page-note"><summary>AI-generated page note</summary><video controls playsinline preload="none" style="aspect-ratio: 720 / 1280"><source src="assets/intro.mp4" type="video/mp4">Your browser does not support video.</video></details>
+      <details class="page-note"><summary>How the site was generated (legacy version)</summary><video controls playsinline preload="none" style="aspect-ratio: 1224 / 1080"><source src="assets/website_gen.mp4" type="video/mp4">Your browser does not support video.</video></details>
     </section>`
 });
 
@@ -184,7 +184,7 @@ const group = layout({
     <section class="section" id="phd-students">
       <h2 class="rule-title">Ph.D. Students</h2>
       <article class="group-member" aria-labelledby="sagar-name">
-        <img class="group-member__photo" src="assets/sagar.jpg" alt="Portrait of Sagar Kumar Das" width="1024" height="1248">
+        ${picture("assets/sagar.jpg", 'class="group-member__photo" alt="Portrait of Sagar Kumar Das" width="1024" height="1248"')}
         <div class="group-member__bio">
           <h3 id="sagar-name">Sagar Kumar Das</h3>
           <p class="group-member__role">Incoming Ph.D. student · Spring 2027</p>
@@ -203,6 +203,18 @@ function assetUrl(relativePath) {
   return relativePath.split("/").map(encodeURIComponent).join("/");
 }
 
+// Keep the original as the compatibility fallback and full-resolution lightbox URL.
+function picture(src, attributes) {
+  const img = `<img src="${assetUrl(src)}" ${attributes}>`;
+  const base = src.slice(0, -path.extname(src).length);
+  if (!fs.existsSync(path.join(root, base + ".avif"))) return img;
+  const candidates = [assetUrl(base + ".avif")];
+  if (fs.existsSync(path.join(root, base + "@2x.avif"))) {
+    candidates.push(assetUrl(base + "@2x.avif") + " 2x");
+  }
+  return `<picture><source type="image/avif" srcset="${candidates.join(", ")}">${img}</picture>`;
+}
+
 function paperItem(citation) {
   const match = citation.match(/^(.*?\bdoi:\s*)([^\s,]+)(.*)$/i);
   if (match) {
@@ -217,14 +229,14 @@ function researchCarousel({ label = "", images = [], video = null, aspect = "lan
     ...images.map((src, index) =>
       `<figure class="research-carousel__slide${index === 0 ? " is-active" : ""}" data-carousel-slide${index === 0 ? "" : " hidden"}>
         <div class="research-carousel__media">
-          <img src="${assetUrl(src)}" alt="${escapeHtml(title)}${label ? ` — ${escapeHtml(label)}` : ""} — slide ${index + 1}" loading="lazy" data-lightbox-trigger tabindex="0" role="button" aria-label="Enlarge figure">
+          ${picture(src, `alt="${escapeHtml(title)}${label ? ` — ${escapeHtml(label)}` : ""} — slide ${index + 1}" loading="lazy" data-lightbox-trigger tabindex="0" role="button" aria-label="Enlarge figure"`)}
         </div>
       </figure>`
     ),
     ...(video
       ? [`<figure class="research-carousel__slide${images.length === 0 ? " is-active" : ""}" data-carousel-slide${images.length === 0 ? "" : " hidden"}>
         <div class="research-carousel__media">
-          <video controls playsinline preload="metadata" data-lightbox-src="${assetUrl(video)}"><source src="${assetUrl(video)}" type="video/mp4">Your browser does not support video.</video>
+          <video controls playsinline preload="none" data-lightbox-src="${assetUrl(video)}"><source src="${assetUrl(video)}" type="video/mp4">Your browser does not support video.</video>
           <button class="research-carousel__enlarge" type="button" data-lightbox-trigger aria-label="Enlarge video">Enlarge</button>
         </div>
       </figure>`]
@@ -373,8 +385,8 @@ const teaching = layout({
     <header class="page-header"><p class="eyebrow">Learning by building</p><h1>Teaching</h1></header>
     <section><h2 class="rule-title">Courses</h2><article class="card card--accent"><h3>Fundamentals of AI for Power Electronics Design</h3><p class="muted">University of Arkansas · Graduate course · 3 credits · 40 hours</p><p>Topics include metaheuristic optimization, machine learning, generative-AI engineering, reinforcement learning for control, and project-based implementation.</p>
       <div class="section-media">
-        <figure class="media-card"><img src="assets/teaching_grad.jpg" alt="Teaching Fundamentals of AI for Power Electronics Design"><figcaption>Fundamentals of AI for Power Electronics Design</figcaption></figure>
-        <div class="media-card"><video controls playsinline preload="metadata"><source src="assets/grad_course_outcome.mp4" type="video/mp4">Your browser does not support video.</video><div class="media-card__caption">Graduate-course outcome: Fundamentals of AI for Power Electronics Design</div></div>
+        <figure class="media-card">${picture("assets/teaching_grad.jpg", 'alt="Teaching Fundamentals of AI for Power Electronics Design"')}<figcaption>Fundamentals of AI for Power Electronics Design</figcaption></figure>
+        <div class="media-card"><video controls playsinline preload="none" poster="assets/grad_course_outcome.webp"><source src="assets/grad_course_outcome.mp4" type="video/mp4">Your browser does not support video.</video><div class="media-card__caption">Graduate-course outcome: Fundamentals of AI for Power Electronics Design</div></div>
       </div>
     </article></section>
     <section><h2 class="rule-title">Graduate Students</h2>
@@ -383,13 +395,13 @@ const teaching = layout({
           <div class="mentee"><dt>David Setor Agogo-Mawuli · 2024–Present</dt><dd>AI-based reliability analysis and layout optimization for SiC power modules.</dd></div>
           <div class="mentee"><dt>Anna Corbitt · 2025–Present</dt><dd>Energy-efficient remaining-useful-life prediction for traction inverters.</dd></div>
         </dl>
-        <div class="section-media"><figure class="media-card"><img src="assets/teaching_awards_2026.jpg" alt="Outstanding Mentor Award with David Setor Agogo-Mawuli"><figcaption>Outstanding Mentor Award (2026) - David Setor Agogo-Mawuli</figcaption></figure></div>
+        <div class="section-media"><figure class="media-card">${picture("assets/teaching_awards_2026.jpg", 'alt="Outstanding Mentor Award with David Setor Agogo-Mawuli" loading="lazy"')}<figcaption>Outstanding Mentor Award (2026) - David Setor Agogo-Mawuli</figcaption></figure></div>
       </div>
     </section>
     <section><h2 class="rule-title">REU Students</h2>
       <div class="teaching-split">
         <p>Supervised four NSF Research Experiences for Undergraduates students in AI for power-electronics design; student work led to a technical paper at IEEE DMC 2025.</p>
-        <div class="section-media"><figure class="media-card"><img src="assets/teaching_reu.jpg" alt="Mentoring REU students"><figcaption>Mentoring REU students</figcaption></figure></div>
+        <div class="section-media"><figure class="media-card">${picture("assets/teaching_reu.jpg", 'alt="Mentoring REU students" loading="lazy"')}<figcaption>Mentoring REU students</figcaption></figure></div>
       </div>
     </section>
     <section><h2 class="rule-title">Initiatives &amp; Service</h2><div class="stack-list">
@@ -401,7 +413,7 @@ const teaching = layout({
           <li><a href="https://github.com/XinzeLee/traction-inverter-explorer">Traction Inverter Explorer</a></li>
           <li><a href="https://github.com/XinzeLee/AI4PE-explorer">AI4PE Explorer</a></li>
         </ul>
-        <figure class="media-card education-preview"><img src="assets/ai4pe-explorer.png" alt="AI4PE Explorer showing an interactive 3D dual-active-bridge converter and its high-frequency transformer" width="1440" height="900" loading="lazy"><figcaption>AI4PE Explorer: an interactive view of a dual-active-bridge converter and illustrative demonstration of AI in power electronics.</figcaption></figure>
+        <figure class="media-card education-preview">${picture("assets/ai4pe-explorer.png", 'alt="AI4PE Explorer showing an interactive 3D dual-active-bridge converter and its high-frequency transformer" width="1440" height="900" loading="lazy"')}<figcaption>AI4PE Explorer: an interactive view of a dual-active-bridge converter and illustrative demonstration of AI in power electronics.</figcaption></figure>
       </article>
     </div></section>`
 });

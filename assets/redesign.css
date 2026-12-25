@@ -36,6 +36,7 @@ a {
 }
 a:hover { color: #0b263a; text-decoration-color: currentColor; }
 img, video { max-width: 100%; }
+picture { display: contents; }
 button, input { font: inherit; }
 
 .skip-link {
@@ -689,6 +690,7 @@ p { margin: .55rem 0 1rem; }
 .research-carousel__slide img {
   cursor: zoom-in;
 }
+.research-carousel__slide video { width: 100%; aspect-ratio: 16 / 9; }
 .research-carousel__enlarge {
   position: absolute;
   top: .45rem;

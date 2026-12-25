@@ -19,8 +19,12 @@ const errors = [];
 
 for (const file of allPages) {
   const html = fs.readFileSync(path.join(root, file), "utf8");
-  for (const match of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
-    const url = match[1].split("#")[0].split("?")[0];
+  const urls = [...html.matchAll(/(?:href|src|poster)="([^"]+)"/g)].map(match => match[1]);
+  for (const [, srcset] of html.matchAll(/srcset="([^"]+)"/g)) {
+    for (const entry of srcset.split(",")) urls.push(entry.trim().split(/\s+/)[0]);
+  }
+  for (const value of urls) {
+    const url = value.split("#")[0].split("?")[0];
     if (!url || /^(https?:|mailto:|data:)/.test(url)) continue;
     const decoded = decodeURIComponent(url);
     const target = path.resolve(root, path.dirname(file), decoded);
@@ -30,6 +34,10 @@ for (const file of allPages) {
 
 for (const file of mainPages) {
   const html = fs.readFileSync(path.join(root, file), "utf8");
+  if (!html.includes('srcset="assets/XZL_photo.avif"')) errors.push(`${file}: missing optimized portrait`);
+  for (const [video] of html.matchAll(/<video\b[^>]*>/g)) {
+    if (!video.includes('preload="none"')) errors.push(`${file}: video should load on demand`);
+  }
   const activeLinks = (html.match(/aria-current="page"/g) || []).length;
   if (activeLinks !== 1) errors.push(`${file}: expected one active navigation link`);
   for (const tag of ["html", "head", "body", "main", "aside"]) {
